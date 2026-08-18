@@ -37,6 +37,9 @@ Import the repository into Vercel. Vercel will detect Vite automatically.
 - Output directory: `dist`
 - Install command: `npm install`
 
+## Live link
+https://gameharbor-react.vercel.app/
+
 The included `vercel.json` sends direct visits to React Router routes back to `index.html`.
 
 All commerce, account, subscription, and checkout features are local demonstrations. No real payment or personal information is transmitted.
